@@ -58,7 +58,7 @@ class PremiumInfo {
 class GamecharacterData {
   String? name;
   GamecharacterDataRace? race;
-  GamecharacterDataClass? class;
+  GamecharacterDataClass? classValue;
   String? background;
   String? personality;
   String? motivation;
@@ -71,7 +71,7 @@ class GamecharacterData {
   GamecharacterData({
     this.name,
     this.race,
-    this.class,
+    this.classValue,
     this.background,
     this.personality,
     this.motivation,
@@ -85,7 +85,7 @@ class GamecharacterData {
   factory GamecharacterData.fromJson(Map<String, dynamic> json) => GamecharacterData(
       name: json['name'],
       race: json['race'] != null ? GamecharacterDataRace.fromJson(json['race']) : null,
-      class: json['class'] != null ? GamecharacterDataClass.fromJson(json['class']) : null,
+      classValue: json['class'] != null ? GamecharacterDataClass.fromJson(json['class']) : null,
       background: json['background'],
       personality: json['personality'],
       motivation: json['motivation'],
