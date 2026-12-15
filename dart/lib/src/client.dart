@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/gamecharacter?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [race] - Character race: Human, Elf, Dwarf, Halfling, Orc, Gnome, Tiefling, Dragonborn, Half-Elf, Goblin [maxLength: 40]
+/// * [race] - Character race: Human, Elf, Dwarf, Halfling, Orc, Gnome, Tiefling, Dragonborn, Half-Elf, Half-Orc, Goblin [maxLength: 40]
 /// * [class] - Character class: Warrior, Mage, Rogue, Cleric, Ranger, Paladin, Barbarian, Bard, Druid, Monk, Warlock, Necromancer [maxLength: 40]
 class GamecharacterClient {
   final String apiKey;
