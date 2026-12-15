@@ -11,7 +11,7 @@ namespace APIVerve.API.GameCharacterGenerator
     public class GameCharacterGeneratorQueryOptions
     {
         /// <summary>
-        /// Character race: Human, Elf, Dwarf, Halfling, Orc, Gnome, Tiefling, Dragonborn, Half-Elf, Goblin
+        /// Character race: Human, Elf, Dwarf, Halfling, Orc, Gnome, Tiefling, Dragonborn, Half-Elf, Half-Orc, Goblin
         /// </summary>
         [JsonProperty("race")]
         public string Race { get; set; }
