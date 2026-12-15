@@ -29,7 +29,7 @@ paths:
           required: false
           description: >-
             Character race: Human, Elf, Dwarf, Halfling, Orc, Gnome, Tiefling,
-            Dragonborn, Half-Elf, Goblin
+            Dragonborn, Half-Elf, Half-Orc, Goblin
           example: elf
         - name: class
           in: query
